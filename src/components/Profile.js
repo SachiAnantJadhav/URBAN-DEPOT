@@ -222,7 +222,7 @@ const Profile = () => {
     
     return (
         <div className="profile-container">
-            <div className="header">
+            <div className="header1">
                 <div className="avatar">
                     {getInitials(userEmail)}
                 </div>

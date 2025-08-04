@@ -139,15 +139,15 @@
 
 .map-search button {
     background-color: #000000;
-    color: gold;
+    color: #fff;
     cursor: pointer;
     margin-block: inherit;
     transition: background-color 0.3s ease; /* Smooth transition for hover */
 }
 
 .map-search button:hover {
-    background-color: #c1b532;
-    color: #000000;
+    background-color: #7a1a32;
+    color: #fff;
 }
 
 /* Popup styles for selected place */

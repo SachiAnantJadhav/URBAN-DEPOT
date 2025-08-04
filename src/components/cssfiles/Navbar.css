@@ -2,7 +2,7 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    /* box-sizing: border-box; */
 }
 
 
@@ -15,26 +15,24 @@
 
 
 .urban-navbar {
-    
-    padding: 0;
+    position: relative;
     display: flex;
-    align-items: center;
-    justify-content: space-between; /* Keep title and links separate */
-    background: rgb(243, 237, 237);
-    font-family: 'Bruno Ace', sans-serif;
-    transition: background-color 0.3s ease, padding 0.3s ease;
-    height: 90px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    align-items: center; 
+    justify-content: space-between; 
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 4;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(206, 206, 206, 0.3);
 }
 
 .urban-navbar-title {
-    font-size: 36px;
-    font-weight: bold;
-    letter-spacing: 1px;
-    color: #333;
-    margin-bottom: 20px;
-    margin-left: 10px; /* Keep title margin as is */
-    align-items: center;
+    color: #7a1a32;
+    font-size: 1.8rem;
+    font-weight: 700;
 }
 
 .urban-navbar-links {
@@ -55,10 +53,9 @@
     display: flex;
     align-items: center;
 }
-.urban-navbar-links a:first-of-type {
-    margin-right: -26px; /* Reduces space only after the Home icon */
-}
-
+/* .urban-navbar-links a:first-of-type {
+    margin-right: -26px; 
+} */
 /* Icon-specific styling */
 .urban-navbar-links i {
     font-size: 24px; /* Larger icon size */
@@ -66,23 +63,50 @@
     color: #000; /* Icon color */
 }
 .urban-navbar-links .no-hover:hover {
-    transform: scale(1.1); /* Slightly enlarge icon */
+    /* transform: scale(1.1);  */
     opacity: 0.8; /* Slightly reduce opacity */
-    transition: transform 0.2s ease, opacity 0.2s ease; /* Smooth transition */
+    transition: transform 0.2s ease, opacity 0.2s ease; 
+    color: #7a1a32;
 }
 
 /* Hover effect for Dropdown (Hamburger) icon */
 .urban-hamburger-icon:hover {
     transform: scale(1.1); /* Slightly enlarge icon */
     opacity: 0.8; /* Slightly reduce opacity */
-    transition: transform 0.2s ease, opacity 0.2s ease; /* Smooth transition */
+    /* transition: transform 0.2s ease, opacity 0.2s ease;  */
+    color: #7a1a32;
+     
+}
+
+.urban-navbar-links a {
+  position: relative; /* Necessary for the ::after positioning */
+  text-decoration: none;
+  color: #000;
+  /* font-weight: 500; */
+  transition: color 0.3s ease;
+}
+
+.urban-navbar-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #7a1a32;
+  transition: width 0.3s ease;
 }
 
 .urban-navbar-links a:hover {
-    background-color: #333;
-    color: #e5cb0b;
-    transform: translateY(-2px);
+  background-color: #fff;
+  color: #7a1a32;
+  /* transform: translateY(-2px); */
 }
+
+.urban-navbar-links a:hover::after {
+  width: 100%;
+}
+
 
 .urban-navbar-user-info {
     display: flex;
@@ -106,7 +130,8 @@
 }
 
 .urban-navbar-logout-btn:hover {
-    background-color: #c33c2f;
+    background-color: #7a1a32;
+    color:#fff;
 }
 
 /* Responsive Design */
@@ -163,18 +188,24 @@
 
 /* Dropdown Menu Links */
 .urban-dropdown-menu a {
-    padding: 10px 15px; /* Space inside dropdown items, adjusted */
+    padding: 10px 10px; /* Space inside dropdown items, adjusted */
+    border-radius: 5px;
     text-decoration: none;
     color: #ffffff; /* Text color */
-    transition: background-color 0.3s, color 0.3s;
-    width: 100%; /* Full width for easier clicking */
+    /* transition: background-color 0.3s, color 0.3s; */
+    /* width: 100%; */
 }
 
 /* Dropdown Menu Item Hover Effect */
 .urban-dropdown-menu a:hover {
-    background-color: #333; /* Dark background on hover */
-    color: #e5cb0b; /* Change text color on hover */
+    background-color: #7a1a32; /* Dark background on hover */
+    color: #fff; /* Change text color on hover */
 }
+/* Remove underline animation for dropdown links */
+.urban-dropdown-menu a::after {
+  content: none !important;
+}
+
 /* Dropdown Logout Button */
 .urban-dropdown-menu .urban-navbar-logout-btn {
     width: 100%; /* Make logout button full width */
@@ -191,16 +222,20 @@
 
 /* Logout Button Hover Effect */
 .urban-dropdown-menu .urban-navbar-logout-btn:hover {
-    color: #980e0e; /* Change text color on hover */
+    background-color: #7a1a32; /* Dark background on hover */
+    color: #fff; /* Change text color on hover */
 }
 .urban-navbar-logo {
     display: flex;
     margin-right: 20px;
-    margin-left: 40px; /* Adjust this value to shift the logo left */
+    margin-left: 30px; /* Adjust this value to shift the logo left */
     align-items: center; /* Center the logo and title vertically */
 }
 
 .urban-logo {
-    height: 80px; /* Adjust height as needed */
-    margin-right: 25px; /* Space between the logo and the title */
+    width: 62px;
+    height: 62px;
+    /* object-fit: contain; */
+    /* height: 80px; Adjust height as needed */
+    margin-right: 23px; /* Space between the logo and the title */
 }

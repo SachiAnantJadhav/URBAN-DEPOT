@@ -111,7 +111,7 @@ const Login = () => {
 
   return (
     <div className="login-page" style={{
-    backgroundImage: `url("/graphic.png")`}}>
+    backgroundImage: `url("/grey3.jpg")`}}>
       <ToastContainer position="top-right" autoClose={5000} hideProgressBar={false} />
 
       <div className={`form-container ${isSignUp ? "show-signup" : "show-login"}`}>

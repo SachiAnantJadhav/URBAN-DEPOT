@@ -3,14 +3,14 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    /* box-sizing: border-box; */
     font-family: 'Poppins', sans-serif;
 }
 
 /* body */
 .login-page {
     position: relative; /* Set position to relative */
-   
+   background-color:#000;
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
@@ -24,6 +24,7 @@
 
 /* form */
 .form-container {
+    box-sizing: border-box;
     display: flex;
     width: 1000px;
     height: 600px;
@@ -102,10 +103,12 @@
 }
 
 .btn-1 {
-    background: #21264D;
+    background: #7a1a32;
+    border: 2px solid #777777;
 }
 .btn-2 {
-    background: #21264D;
+    background: #7a1a32;
+    border: 2px solid #777777;
 }
 .btn:hover {
     opacity: 0.85; /* Shared hover effect */
@@ -119,7 +122,7 @@
     display: flex;
     flex-direction: column;
     align-items: stretch;
-    width: 100%;
+    width: 85%;
     margin-top: -0px;
     padding: 0 4vw;
     transition: left .3s ease;
@@ -133,13 +136,13 @@
     display: flex;
     flex-direction: column;
     align-items: stretch;
-    width: 100%;
+    width: 85%;
     padding: 0 4vw;
     transition: left .3s ease;
 }
 
 .show-signup .register-form {
-    left: 50%; /* Move it to the center */
+    left: 50%; 
 }
 
 .show-signup .login-form {
@@ -173,7 +176,7 @@
 }
 
 .input-field {
-    width: 100%;
+    width: 92%;
     height: 55px;
     padding: 0 15px;
     margin: 10px 0;
@@ -225,7 +228,7 @@
     padding: 0 15px;
     margin: 10px 0;
     color: #ffff;
-    background: #21264D;
+    background: rgba(255, 255, 255, 0.337);
     border: none;
     border-radius: 10px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
@@ -241,7 +244,7 @@
     display: flex;
     align-items: center;
     justify-content: center; /* Center the content */
-    background: #db4437; /* Google red color */
+    background: rgba(255, 255, 255, 0.337); /* Google red color */
     color: #ffffff; /* White text color */
     border: none;
     border-radius: 10px;
@@ -254,7 +257,7 @@
 }
 
 .google-btn:hover {
-    background: #971c0c; /* Darker shade of Google red for hover */
+    background: #7a1a32; /* Darker shade of Google red for hover */
     opacity: 0.95; /* Slight opacity change */
 }
 
@@ -271,3 +274,128 @@
     margin-left: -9px;
 }
 
+/*responsive*/
+@media (max-width: 768px) {
+  html, body {
+    overflow: hidden;
+    overflow-y: auto;
+  }
+
+  .form-container {
+    flex-direction: column;
+    width: 100%;
+    max-width: 95%;
+    /* height: 100%; */
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    min-height: 500px;
+  }
+
+  .col-1 {
+    display: none; 
+  }
+
+  .col-2 {
+    width: 100%;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+  }
+
+  .btn-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    z-index: 2;
+  }
+
+  .btn1 {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 30px;
+  }
+
+  /* .login-form,
+  .register-form {
+    position: absolute;
+    top: 100px;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    transition: transform 0.4s ease;
+  } */
+.login-form,
+.register-form {
+     z-index: 2;
+  position: absolute;
+  /* top: 120px; */
+  width: 80%;
+  /* padding: 20px; */
+  transition: left 0.4s ease;
+}
+
+.login-form {
+  left: 50%;
+}
+
+/* .register-form {
+  left: 100%;
+} */
+
+.show-signup .login-form {
+  left: -100%;
+}
+
+.show-signup .register-form {
+  left: 50%;
+}
+
+  /* .register-form {
+    transform: translateX(100%);
+  }
+
+  .show-signup .login-form {
+    transform: translateX(-100%);
+  }
+
+  .show-signup .register-form {
+    transform: translateX(0);
+  } */
+
+  .form-title {
+    font-size: 22px;
+    margin-bottom: 15px;
+    text-align: center;
+    color: #fff;
+  }
+
+  .input-box {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .input-field {
+    width: 95%;
+    font-size: 14px;
+    padding: 0 12px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+  }
+
+  .input-submit,
+  .google-btn {
+    width: 100%;
+    height: 50px;
+    font-size: 15px;
+    margin-top: 10px;
+  }
+
+  .google-icon {
+    font-size: 20px;
+  }
+}

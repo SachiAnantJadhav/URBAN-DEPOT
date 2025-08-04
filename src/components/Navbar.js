@@ -39,13 +39,13 @@ const Navbar = ({ userEmail }) => {
         <Link to="/map">
           <img src="/urbanlogo1.png" alt="Urban Depot Logo" className="urban-logo" />
         </Link>
-        <h1 className="urban-navbar-title"><strong>URBANDEPOT</strong></h1>
+        <h1 className="urban-navbar-title">urbandepot</h1>
       </div>
       <div className="urban-navbar-links">
         <Link to="/map" className="no-hover" onClick={handleLinkClick}>
           <i className="fas fa-home"></i> 
         </Link>
-        <Link to="/register-place" onClick={handleLinkClick}>LIST YOUR SPACE</Link>
+        <Link to="/register-place" onClick={handleLinkClick}>List Your Space</Link>
         <div className="urban-navbar-dropdown">
           <div className="urban-hamburger-icon" onClick={toggleDropdown}>
             <i className="fas fa-bars"></i>
@@ -66,9 +66,8 @@ const Navbar = ({ userEmail }) => {
     </button>
   </div>
 )}
-
-        </div>
-      </div>
+</div>
+</div>
       {/* renders the email */}
       {userEmail && (
         <div className="urban-navbar-user-info">
